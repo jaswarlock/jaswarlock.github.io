@@ -271,7 +271,7 @@
                             <!-- Upper Link -->
                             <path d="M155 142L228 128L231 142L158 156Z" fill="#FFFDF8" stroke="#1C2819" stroke-width="3" stroke-linejoin="round"/>
                             <circle cx="231" cy="135" r="8" fill="#E9C46A" stroke="#1C2819" stroke-width="3"/>
-                            <!-- Robotiq 2F-85 Gripper & Dosing Vial -->
+                            <!-- xArm Gripper & Dosing Vial -->
                             <path d="M239 135H254M254 124V146M254 124H267M254 146H267" stroke="#1C2819" stroke-width="3.5" stroke-linecap="round"/>
                             <rect x="256" y="129" width="10" height="12" rx="2" fill="#E9C46A" stroke="#1C2819" stroke-width="2"/>
                             <!-- Analytical Balance / Scale -->
@@ -349,7 +349,7 @@
                         <div class="lg:col-span-7 space-y-4">
                             <div class="flex flex-wrap items-center justify-between gap-2">
                                 <span class="bg-terracotta text-white font-mono text-xs font-bold px-3 py-1 rounded-lg cartoon-badge">
-                                    CAPSTONE TEAM LEAD • OCT 2026 – PRESENT
+                                    CAPSTONE TEAM LEAD • SEPT 2026 – PRESENT
                                 </span>
                                 <span class="font-mono text-xs font-bold text-pine bg-moss/60 px-3 py-1 rounded-lg border border-ink">
                                     $56,000 Total Budget Managed
@@ -367,7 +367,7 @@
                             <ul class="space-y-2.5 text-sm sm:text-base text-ink">
                                 <li class="flex items-start gap-2.5">
                                     <span class="text-terracotta font-bold mt-0.5">🌱</span>
-                                    <span><strong>ROS2 & Closed-Loop Hardware Stack:</strong> Integrating a 6-DOF <strong>UFACTORY xArm 6</strong> manipulator and <strong>Robotiq 2F-85</strong> adaptive gripper with a <strong>Raspberry Pi 5</strong> running <strong>ROS2</strong> for trajectory control and real-time gravimetric feedback via a <strong>0.01g resolution</strong> analytical balance.</span>
+                                    <span><strong>ROS2 & Closed-Loop Hardware Stack:</strong> Integrating a 6-DOF <strong>UFACTORY xArm 6</strong> manipulator and <strong>xArm Gripper</strong> with a <strong>Raspberry Pi 5</strong> running <strong>ROS2</strong> for trajectory control and real-time gravimetric feedback via a <strong>0.01g resolution</strong> analytical balance.</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
                                     <span class="text-terracotta font-bold mt-0.5">🌱</span>
@@ -382,7 +382,7 @@
                             <div class="flex flex-wrap gap-2 pt-2">
                                 <span class="font-mono text-xs bg-cream px-2.5 py-1 rounded-md border border-ink font-semibold">ROS2</span>
                                 <span class="font-mono text-xs bg-cream px-2.5 py-1 rounded-md border border-ink font-semibold">UFACTORY xArm 6</span>
-                                <span class="font-mono text-xs bg-cream px-2.5 py-1 rounded-md border border-ink font-semibold">Robotiq 2F-85</span>
+                                <span class="font-mono text-xs bg-cream px-2.5 py-1 rounded-md border border-ink font-semibold">xArm Gripper</span>
                                 <span class="font-mono text-xs bg-cream px-2.5 py-1 rounded-md border border-ink font-semibold">Raspberry Pi 5</span>
                                 <span class="font-mono text-xs bg-cream px-2.5 py-1 rounded-md border border-ink font-semibold">0.01g Gravimetric Feedback</span>
                             </div>
@@ -421,7 +421,7 @@
                                     <path d="M107 73L196 58L199 72L110 87Z" fill="#FFFDF8" stroke="#1C2819" stroke-width="2.5" stroke-linejoin="round"/>
                                     <circle cx="198" cy="65" r="8" fill="#E9C46A" stroke="#1C2819" stroke-width="2.5"/>
 
-                                    <!-- Robotiq 2F-85 Gripper & Powder Hopper Vial -->
+                                    <!-- xArm Gripper & Powder Hopper Vial -->
                                     <path d="M206 65H222M222 52V78M222 52H238M222 78H238" stroke="#1C2819" stroke-width="3.5" stroke-linecap="round"/>
                                     <rect x="225" y="56" width="16" height="20" rx="3" fill="#F4A261" stroke="#1C2819" stroke-width="2"/>
                                     <!-- Falling Pharmaceutical Powder Stream (MCC / MgSt / CSD) -->
@@ -445,7 +445,7 @@
                                 <!-- CARTOON SVG END -->
 
                                 <p class="font-mono text-[11px] text-wood mt-2.5 text-center">
-                                    <strong>Fig 1.1:</strong> UFACTORY xArm 6 &amp; Robotiq 2F-85 closed-loop gravimetric dosing architecture.
+                                    <strong>Fig 1.1:</strong> UFACTORY xArm 6 &amp; xArm Gripper closed-loop gravimetric dosing architecture.
                                 </p>
                             </div>
                         </div>
@@ -583,7 +583,7 @@
                                 </li>
                                 <li class="flex items-start gap-2.5">
                                     <span class="text-pine font-bold mt-0.5">💧</span>
-                                    <span><strong>Transient Gain Optimization:</strong> Systematically tuned $K_p, K_i, K_d$ gains to minimize overshoot, accelerate settling time, and eliminate steady-state error across step changes.</span>
+                                    <span><strong>Transient Gain Optimization:</strong> Systematically tuned K<sub>p</sub>, K<sub>i</sub>, and K<sub>d</sub> gains to minimize overshoot, accelerate settling time, and eliminate steady-state error across step changes.</span>
                                 </li>
                             </ul>
 
@@ -672,7 +672,7 @@
                             Leading thermal management of the high-voltage tractive battery pack to prevent thermal derating during endurance events while minimizing cooling weight.
                         </p>
                         <ul class="space-y-1.5 text-sm text-ink">
-                            <li>• <strong>Python 50 Hz TDMS Telemetry Pipeline:</strong> Authored custom Python scripts to batch-convert thousands of Emeter TDMS logs, plotting transient temperature slopes ($\Delta T/\Delta t$) to define safe thermal envelopes.</li>
+                            <li>• <strong>Python 50 Hz TDMS Telemetry Pipeline:</strong> Authored custom Python scripts to batch-convert thousands of Emeter TDMS logs, plotting transient temperature slopes (ΔT/Δt) to define safe thermal envelopes.</li>
                             <li>• <strong>Passive Pre-Chilled Fluid Architecture:</strong> Validated via hand calculations and CFD that cycling pre-chilled fluid between events eliminates active on-track water pumping, saving 1.2 kg.</li>
                         </ul>
                     </div>
@@ -720,8 +720,8 @@
                             Designed and aerodynamically optimized a multi-element rear wing package to maximize cornering downforce with minimal drag penalty.
                         </p>
                         <ul class="space-y-1.5 text-sm text-ink">
-                            <li>• <strong>ANSYS Fluent RANS Sweeps:</strong> Simulated airflow across Reynolds numbers $\text{Re } 2\text{--}5\times 10^5$ to optimize element camber, slot gaps, and angles of attack.</li>
-                            <li>• <strong>Vortex & Wake Management:</strong> Delayed boundary-layer separation on the aggressive upper flap elements, boosting $C_L/C_D$ by <strong>15%</strong>.</li>
+                            <li>• <strong>ANSYS Fluent RANS Sweeps:</strong> Simulated airflow across Reynolds numbers 2–5 × 10<sup>5</sup> to optimize element camber, slot gaps, and angles of attack.</li>
+                            <li>• <strong>Vortex & Wake Management:</strong> Delayed boundary-layer separation on the aggressive upper flap elements, boosting C<sub>L</sub>/C<sub>D</sub> by <strong>15%</strong>.</li>
                         </ul>
                     </div>
 
@@ -748,7 +748,7 @@
                         </svg>
                         <!-- CARTOON SVG END -->
                         <p class="font-mono text-[10px] text-wood mt-1.5 text-center">
-                            <strong>Fig 2.2:</strong> Multi-element slot-gap airflow attachment across Re $2\text{--}5\times 10^5$.
+                            <strong>Fig 2.2:</strong> Multi-element slot-gap airflow attachment across Re 2–5 × 10<sup>5</sup>.
                         </p>
                     </div>
                 </article>
@@ -982,7 +982,7 @@
                             <ul class="space-y-2.5 text-sm sm:text-base text-ink">
                                 <li class="flex items-start gap-2.5">
                                     <span class="text-pine font-bold mt-0.5">🔬</span>
-                                    <span><strong>Novel Thick-Layer Fabrication:</strong> Developed a flat-surface deposition technique in 100 mm Petri dishes (calculating mass from density $\rho$ and target height $h$) to cast uniform hydrogel films from <strong>50 $\mu$m to 2 mm</strong>—surpassing conventional spin-coating limits (12–50 $\mu$m).</span>
+                                    <span><strong>Novel Thick-Layer Fabrication:</strong> Developed a flat-surface deposition technique in 100 mm Petri dishes (calculating mass from density ρ and target height h) to cast uniform hydrogel films from <strong>50 µm to 2 mm</strong>—surpassing conventional spin-coating limits (12–50 µm).</span>
                                 </li>
                                 <li class="flex items-start gap-2.5">
                                     <span class="text-pine font-bold mt-0.5">🔬</span>
@@ -1037,7 +1037,7 @@
                                 <!-- CARTOON SVG END -->
 
                                 <p class="font-mono text-[11px] text-wood mt-2.5 text-center">
-                                    <strong>Fig 3.2:</strong> Custom optical imaging platform capturing viscoelastic wetting ridges on 50 $\mu$m–2 mm hydrogels.
+                                    <strong>Fig 3.2:</strong> Custom optical imaging platform capturing viscoelastic wetting ridges on 50 µm–2 mm hydrogels.
                                 </p>
                             </div>
                         </div>
@@ -1067,8 +1067,8 @@
                 <div class="cartoon-box cartoon-box-hover p-6 bg-cardbg flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex items-center justify-between">
-                            <span class="font-mono text-xs font-bold bg-sunflower px-2.5 py-1 rounded border border-ink">July 2026 – Sept 2026</span>
-                            <span class="font-mono text-xs text-wood font-semibold">San Jose, CA</span>
+                            <span class="font-mono text-xs font-bold bg-sunflower px-2.5 py-1 rounded border border-ink">June 2026 – Sept 2026</span>
+                            <span class="font-mono text-xs text-wood font-semibold">Hangzhou, China</span>
                         </div>
                         <div>
                             <h3 class="font-cartoon text-xl font-bold text-forest">Silergy Corp</h3>
@@ -1177,7 +1177,7 @@
                     <div class="w-10 h-10 rounded-lg bg-sunset border-2 border-ink flex items-center justify-center text-xl">⚡</div>
                     <h3 class="font-cartoon text-lg font-bold text-forest">Electronics &amp; Robotics</h3>
                     <p class="text-xs text-ink leading-relaxed font-medium">
-                        PCB Design (Altium), UFACTORY xArm 6, Robotiq 2F-85, Raspberry Pi 5, PID Control, Sensor Fusion, TDMS Telemetry.
+                        PCB Design (Altium), UFACTORY xArm 6, xArm Gripper, Raspberry Pi 5, PID Control, Sensor Fusion, TDMS Telemetry.
                     </p>
                 </div>
 
